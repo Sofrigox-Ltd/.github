@@ -1,6 +1,6 @@
 # Sofrigox — <software development company> & open-source <language> libraries
 
-Sofrigox Ltd is a London-based software development company building <custom software, SDKs and open-source libraries> for <developers / businesses>. Explore our <Python/JS/…> libraries, documentation and examples below.
+Sofrigox Ltd is a London-based software development company building <custom software, SDKs and open-source libraries> for <developers / businesses>.
 
 ## What does Sofrigox build?
 - **Open-source libraries** — reusable, well-documented packages for <stack>.
